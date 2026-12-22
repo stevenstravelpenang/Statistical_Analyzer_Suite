@@ -1,4 +1,4 @@
-// Public website configuration for Statistical Analyzer Suite v1.17
+// Public website configuration for Statistical Analyzer Suite v1.18
 // Only https:// URLs and valid email addresses are accepted by the app.
 // Leave any field empty ('') to hide its button cleanly.
 window.SITE_CONFIG = {
